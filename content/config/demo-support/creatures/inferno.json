@@ -1,46 +1,37 @@
 {
-	"core:cerberus" :
-	{
+	"core:cerberus" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:demon" :
-	{
+	"core:demon" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:hornedDemon" :
-	{
+	"core:hornedDemon" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:pitFiend" :
-	{
+	"core:pitFiend" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:pitLord" :
-	{
+	"core:pitLord" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:efreet" :
-	{
+	"core:efreet" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:efreetSultan" :
-	{
+	"core:efreetSultan" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:devil" :
-	{
+	"core:devil" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:archDevil" :
-	{
+	"core:archDevil" : {
 		"disabled" : true,
 		"graphics" : null
 	}

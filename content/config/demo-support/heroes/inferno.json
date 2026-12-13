@@ -1,14 +1,11 @@
 {
-	"core:rashka":
-	{
+	"core:rashka" : {
 		"special" : true
 	},
-	"core:marius":
-	{
+	"core:marius" : {
 		"special" : true
 	},
-	"core:nymus":
-	{
+	"core:nymus" : {
 		"special" : true
 	}
 }

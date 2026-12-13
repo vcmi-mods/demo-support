@@ -1,6 +1,6 @@
 {
 	"name" : "Heroes III Demo - Fairy fix",
-	"description": "",
+	"description" : "",
 	"author" : "misiokles, SXX, George King",
 	"contact" : "",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
@@ -10,8 +10,7 @@
 	"depends" : [
 		"fairy-town"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/creatures.json"
 	]
 }

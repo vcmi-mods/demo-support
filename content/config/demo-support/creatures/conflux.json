@@ -1,91 +1,78 @@
 {
-	"core:psychicElemental" :
-	{
+	"core:psychicElemental" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:magicElemental" :
-	{
+	"core:magicElemental" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:iceElemental" :
-	{
+	"core:iceElemental" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:magmaElemental" :
-	{
+	"core:magmaElemental" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:energyElemental" :
-	{
+	"core:energyElemental" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:firebird" :
-	{
+	"core:firebird" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:phoenix" :
-	{
+	"core:phoenix" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	}
 }

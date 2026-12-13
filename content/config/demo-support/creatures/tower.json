@@ -1,46 +1,37 @@
 {
-	"core:stoneGolem" :
-	{
+	"core:stoneGolem" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:mage" :
-	{
+	"core:mage" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:archMage" :
-	{
+	"core:archMage" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:genie" :
-	{
+	"core:genie" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:masterGenie" :
-	{
+	"core:masterGenie" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:naga" :
-	{
+	"core:naga" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:nagaQueen" :
-	{
+	"core:nagaQueen" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:giant" :
-	{
+	"core:giant" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:titan" :
-	{
+	"core:titan" : {
 		"disabled" : true,
 		"graphics" : null
 	}

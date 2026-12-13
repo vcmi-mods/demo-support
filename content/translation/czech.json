@@ -1,5 +1,7 @@
 {
-	"map.h3demo.event.0.description" : "Vítejte v demoverzi Heroes of Might and Magic III.\n\nS kým chceš bojovat jako první... s mrtvými, nebo s pohřbenými?",
-	"map.h3demo.header.description" : "S kým chceš bojovat jako první? S mrtvými, nebo s pohřbenými?",
-	"map.h3demo.header.name" : "Mrtví a pohřbení"
+	"map.h3demo.event.0.description": "Vítejte v demoverzi Heroes of Might and Magic III.\n\nS kým chceš bojovat jako první... s mrtvými, nebo s pohřbenými?",
+	"map.h3demo.header.description": "S kým chceš bojovat jako první? S mrtvými, nebo s pohřbenými?",
+	"map.h3demo.header.name": "Mrtví a pohřbení",
+	"mod.name": "Heroes III Demo",
+	"mod.description": "Tato modifikace umožňuje hraní s demoverzí Heroes of Might and Magic III.<br/>Obsahuje omezený výběr obsahu, ale stále nabízí pestrou hratelnost.<br/><br/>Hratelná města:<br/>- 🏰 Hrad<br/>- 🏛️ Kobka<br/>- ☠️ Nekropole<br/><br/>Můžeš si zahrát demo mapu <b>Mrtví a pohřbení</b> nebo vygenerovat náhodnou mapu.<br/><br/>Navíc můžeš povolit další modifikace a přidat nová města, objekty a mnoho dalšího!"
 }

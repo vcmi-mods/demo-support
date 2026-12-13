@@ -1,6 +1,6 @@
 {
 	"name" : "Heroes III Demo",
-	"description": "This mod enables support for playing with the demo version of Heroes of Might and Magic III.<br/>It includes a limited selection of content while still offering a variety of gameplay elements.<br/><br/>Playable towns:<br/>- 🏰 Castle<br/>- 🏛️ Dungeon<br/>- ☠️ Necropolis<br/><br/>You can play the original demo map <b>Dead and Buried</b> or generate a random one.<br/><br/>Additionally, you can enable other mods to add new towns, objects, and much more!",
+	"description" : "This mod enables support for playing with the demo version of Heroes of Might and Magic III.<br/>It includes a limited selection of content while still offering a variety of gameplay elements.<br/><br/>Playable towns:<br/>- 🏰 Castle<br/>- 🏛️ Dungeon<br/>- ☠️ Necropolis<br/><br/>You can play the original demo map <b>Dead and Buried</b> or generate a random one.<br/><br/>Additionally, you can enable other mods to add new towns, objects, and much more!",
 	"author" : "misiokles, SXX, George King",
 	"contact" : "",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
@@ -15,13 +15,32 @@
 		"tides-of-war.alternative-creatures",
 		"tides-of-war.hota-balance-compatibility-patch"
 	],
-	"changelog" :
-	{
-		"0.5" : [ "Updated disabled creature definitions and replaced unsupported Serpent Flies in the Dragon Fly Hive for VCMI 1.8 compatibility" ],
-		"0.4" : [ "Castle, Dungeon, Necropolis music theme is now Stronghold theme which exist in Demo instead of nothing", "Fixed missing dwellings and banks" ],
-		"0.3" : [ "Added Horn of the Abyss compatibility", "Added Tides of War compatibility", "Added In The Wake of Gods compatibility", "Added New Monsters pack compatibility", "Added Moon Artifacts compatibility", "Added Asylum, Cathedral, Fairy, Haven, Refugee, Tartarus towns compatibility", "Added HQ Music mod compatibility", "Added Antagarich Burning compatibility" ],
-		"0.2" : [ "Fixed factions configs", "Added main menu config", "Added Czech and Polish translations" ],
-		"0.1" : [ "Initial release" ]
+	"changelog" : {
+		"0.5" : [
+			"Updated disabled creature definitions and replaced unsupported Serpent Flies in the Dragon Fly Hive for VCMI 1.8 compatibility"
+		],
+		"0.4" : [
+			"Castle, Dungeon, Necropolis music theme is now Stronghold theme which exist in Demo instead of nothing",
+			"Fixed missing dwellings and banks"
+		],
+		"0.3" : [
+			"Added Horn of the Abyss compatibility",
+			"Added Tides of War compatibility",
+			"Added In The Wake of Gods compatibility",
+			"Added New Monsters pack compatibility",
+			"Added Moon Artifacts compatibility",
+			"Added Asylum, Cathedral, Fairy, Haven, Refugee, Tartarus towns compatibility",
+			"Added HQ Music mod compatibility",
+			"Added Antagarich Burning compatibility"
+		],
+		"0.2" : [
+			"Fixed factions configs",
+			"Added main menu config",
+			"Added Czech and Polish translations"
+		],
+		"0.1" : [
+			"Initial release"
+		]
 	},
 	"czech" : {
 		"name" : "Heroes III Demo",
@@ -37,8 +56,7 @@
 			"translation/polish.json"
 		]
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/demo-support/factions/castle.json",
 		"config/demo-support/factions/dungeon.json",
 		"config/demo-support/factions/necropolis.json",
@@ -49,8 +67,7 @@
 		"config/demo-support/factions-without-town/stronghold.json",
 		"config/demo-support/factions-without-town/tower.json"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/demo-support/creatures/conflux.json",
 		"config/demo-support/creatures/fortress.json",
 		"config/demo-support/creatures/inferno.json",
@@ -59,8 +76,7 @@
 		"config/demo-support/creatures/tower.json",
 		"config/demo-support/creatures/neutral.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/demo-support/heroes/conflux.json",
 		"config/demo-support/heroes/fortress.json",
 		"config/demo-support/heroes/inferno.json",
@@ -68,12 +84,10 @@
 		"config/demo-support/heroes/stronghold.json",
 		"config/demo-support/heroes/tower.json"
 	],
-	"terrains":
-	[
+	"terrains" : [
 		"config/demo-support/terrains.json"
 	],
-	"objects" : 
-	[
+	"objects" : [
 		"config/demo-support/patched-objects/banks.json",
 		"config/demo-support/patched-objects/dwellings.json"
 	]

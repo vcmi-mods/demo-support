@@ -1,8 +1,7 @@
 {
 	"cathedral-town:cthSexton" : {
-		"sound" :
-		{
-			"shoot": "ZELTSHOT.wav"
+		"sound" : {
+			"shoot" : "ZELTSHOT.wav"
 		}
 	}
 }

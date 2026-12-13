@@ -1,9 +1,9 @@
 {
-	"core:necropolis" :
-	{
-		"town" :
-		{
-			"musicTheme" : [ "music/StrongHold" ]
+	"core:necropolis" : {
+		"town" : {
+			"musicTheme" : [
+				"music/StrongHold"
+			]
 		}
 	}
 }

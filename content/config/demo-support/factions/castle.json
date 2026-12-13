@@ -1,9 +1,9 @@
 {
-	"core:castle" :
-	{
-		"town" :
-		{
-			"musicTheme" : [ "music/StrongHold" ]
+	"core:castle" : {
+		"town" : {
+			"musicTheme" : [
+				"music/StrongHold"
+			]
 		}
 	}
 }

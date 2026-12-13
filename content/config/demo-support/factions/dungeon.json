@@ -1,9 +1,9 @@
 {
-	"core:dungeon" :
-	{
-		"town" :
-		{
-			"musicTheme" : [ "music/StrongHold" ]
+	"core:dungeon" : {
+		"town" : {
+			"musicTheme" : [
+				"music/StrongHold"
+			]
 		}
 	}
 }

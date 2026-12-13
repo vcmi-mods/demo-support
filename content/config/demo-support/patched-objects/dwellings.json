@@ -1,88 +1,132 @@
 {
 	"core:creatureGeneratorCommon" : {
 		"types" : {
-			"basiliskPit": {
+			"basiliskPit" : {
 				"special" : true
 			},
-			"behemothCrag": {
+			"behemothCrag" : {
 				"special" : true
 			},
-			"forsakenPalace": {
-				"creatures": [["magog"]]
+			"forsakenPalace" : {
+				"creatures" : [
+					[
+						"magog"
+					]
+				]
 			},
-			"fireLake": {
-				"creatures": [["gog"]]
+			"fireLake" : {
+				"creatures" : [
+					[
+						"gog"
+					]
+				]
 			},
-			"altarOfWishes": {
+			"altarOfWishes" : {
 				"special" : true
 			},
-			"gorgonLair": {
+			"gorgonLair" : {
 				"special" : true
 			},
-			"dragonCliffs": {
-				"creatures": [["blackDragon"]]
+			"dragonCliffs" : {
+				"creatures" : [
+					[
+						"blackDragon"
+					]
+				]
 			},
-			"hydraPond": {
+			"hydraPond" : {
 				"special" : true
 			},
-			"mageTower": {
+			"mageTower" : {
 				"special" : true
 			},
-			"goldenPavilion": {
+			"goldenPavilion" : {
 				"special" : true
 			},
-			"demonGate": {
+			"demonGate" : {
 				"special" : true
 			},
-			"ogreFort": {
+			"ogreFort" : {
 				"special" : true
 			},
-			"hellHole": {
-				"creatures": [["imp"]]
+			"hellHole" : {
+				"creatures" : [
+					[
+						"imp"
+					]
+				]
 			},
-			"cliffNest": {
+			"cliffNest" : {
 				"special" : true
 			},
-			"cloudTemple": {
+			"cloudTemple" : {
 				"special" : true
 			},
-			"dendroidArches": {
+			"dendroidArches" : {
 				"special" : true
 			},
-			"wyvernNest": {
+			"wyvernNest" : {
 				"special" : true
 			},
-			"unicornGladeBig": {
+			"unicornGladeBig" : {
 				"special" : true
 			},
-			"altarOfThought": {
-				"creatures": [["stormElemental"]]
+			"altarOfThought" : {
+				"creatures" : [
+					[
+						"stormElemental"
+					]
+				]
 			},
-			"pyre": {
+			"pyre" : {
 				"special" : true
 			},
-			"frozenCliffs": {
-				"creatures": [["ghostDragon"]]
+			"frozenCliffs" : {
+				"creatures" : [
+					[
+						"ghostDragon"
+					]
+				]
 			},
-			"crystalCavern": {
-				"creatures": [["redDragon"]]
+			"crystalCavern" : {
+				"creatures" : [
+					[
+						"redDragon"
+					]
+				]
 			},
-			"magicForest": {
-				"creatures": [["redDragon"]]
+			"magicForest" : {
+				"creatures" : [
+					[
+						"redDragon"
+					]
+				]
 			},
-			"sulfurousLair": {
-				"creatures": [["blackDragon"]]
+			"sulfurousLair" : {
+				"creatures" : [
+					[
+						"blackDragon"
+					]
+				]
 			},
-			"enchantersHollow": {
-				"creatures": [["woodElf"]]
+			"enchantersHollow" : {
+				"creatures" : [
+					[
+						"woodElf"
+					]
+				]
 			},
-			"treetopTower": {
-				"creatures": [["woodElf"]]
+			"treetopTower" : {
+				"creatures" : [
+					[
+						"woodElf"
+					]
+				]
 			},
-			"unicornGlade": {
+			"unicornGlade" : {
 				"special" : true
 			},
-			"trollBridge": {
+			"trollBridge" : {
 				"special" : true
 			}
 		}
@@ -90,15 +134,30 @@
 	"core:creatureGeneratorSpecial" : {
 		"types" : {
 			"golemFactory" : {
-				"creatures" : [ // 4 separate "levels" to give them separate growth
-					[ "ironGolem" ],
-					[ "ironGolem" ],
-					[ "ironGolem" ],
-					[ "ironGolem" ]
+				"creatures" : [
+					// 4 separate "levels" to give them separate growth
+					[
+						"ironGolem"
+					],
+					[
+						"ironGolem"
+					],
+					[
+						"ironGolem"
+					],
+					[
+						"ironGolem"
+					]
 				],
 				"guards" : [
-					{ "amount" : 9, "type" : "ironGolem" },
-					{ "amount" : 6, "type" : "ironGolem" }
+					{
+						"amount" : 9,
+						"type" : "ironGolem"
+					},
+					{
+						"amount" : 6,
+						"type" : "ironGolem"
+					}
 				]
 			}
 		}

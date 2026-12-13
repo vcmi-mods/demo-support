@@ -1,14 +1,11 @@
 {
-	"core:bron":
-	{
+	"core:bron" : {
 		"special" : true
 	},
-	"core:alkin":
-	{
+	"core:alkin" : {
 		"special" : true
 	},
-	"core:broghild":
-	{
+	"core:broghild" : {
 		"special" : true
 	}
 }

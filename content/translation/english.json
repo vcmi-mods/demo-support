@@ -1,0 +1,16 @@
+{
+	"mod.name" : "Heroes III Demo",
+	"mod.description" : "This mod enables support for playing with the demo version of Heroes of Might and Magic III.<br/>It includes a limited selection of content while still offering a variety of gameplay elements.<br/><br/>Playable towns:<br/>- 🏰 Castle<br/>- 🏛️ Dungeon<br/>- ☠️ Necropolis<br/><br/>You can play the original demo map <b>Dead and Buried</b> or generate a random one.<br/><br/>Additionally, you can enable other mods to add new towns, objects, and much more!",
+	"mod.antagarich.name" : "Heroes III Demo - Antagarich fix",
+	"mod.asylum.name" : "Heroes III Demo - Asylum fix",
+	"mod.cathedral.name" : "Heroes III Demo - Cathedral fix",
+	"mod.fairy.name" : "Heroes III Demo - Fairy fix",
+	"mod.haven.name" : "Heroes III Demo - Haven fix",
+	"mod.hqmusic.name" : "Heroes III Demo - HQ Music fix",
+	"mod.moon-artifacts.name" : "Heroes III Demo - Moon artifacts fix",
+	"mod.new-monsters-pack.name" : "Heroes III Demo - New monsters pack fix",
+	"mod.refugee.name" : "Heroes III Demo - Refugee fix",
+	"mod.tartarus.name" : "Heroes III Demo - Tartarus fix",
+	"mod.wog-commander.name" : "Heroes III Demo - WoG fix",
+	"mod.wog-level8.name" : "Heroes III Demo - WoG fix"
+}

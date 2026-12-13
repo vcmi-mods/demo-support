@@ -1,36 +1,29 @@
 {
-	"core:orcChieftain" :
-	{
+	"core:orcChieftain" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:ogre" :
-	{
+	"core:ogre" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:ogreMage" :
-	{
+	"core:ogreMage" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:roc" :
-	{
+	"core:roc" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:thunderbird" :
-	{
+	"core:thunderbird" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:behemoth" :
-	{
+	"core:behemoth" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:ancientBehemoth" :
-	{
+	"core:ancientBehemoth" : {
 		"disabled" : true,
 		"graphics" : null
 	}

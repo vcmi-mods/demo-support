@@ -1,18 +1,14 @@
 {
-	"core:thane":
-	{
+	"core:thane" : {
 		"special" : true
 	},
-	"core:fafner":
-	{
+	"core:fafner" : {
 		"special" : true
 	},
-	"core:iona":
-	{
+	"core:iona" : {
 		"special" : true
 	},
-	"core:theodorus":
-	{
+	"core:theodorus" : {
 		"special" : true
 	}
 }

@@ -1,101 +1,86 @@
 {
-	"core:goldGolem" :
-	{
+	"core:goldGolem" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:diamondGolem" :
-	{
+	"core:diamondGolem" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:azureDragon" :
-	{
+	"core:azureDragon" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:crystalDragon" :
-	{
+	"core:crystalDragon" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:fairieDragon" :
-	{
+	"core:fairieDragon" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:rustDragon" :
-	{
+	"core:rustDragon" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:enchanter" :
-	{
+	"core:enchanter" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	},
-	"core:sharpshooter" :
-	{
+	"core:sharpshooter" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:troll" :
-	{
+	"core:troll" : {
 		"disabled" : true,
 		"graphics" : null,
-		"sound" :
-		{
-			"attack": "null.wav",
-			"defend": "null.wav",
-			"killed": "null.wav",
-			"move": "null.wav",
-			"shoot": "null.wav",
-			"wince": "null.wav"
+		"sound" : {
+			"attack" : "null.wav",
+			"defend" : "null.wav",
+			"killed" : "null.wav",
+			"move" : "null.wav",
+			"shoot" : "null.wav",
+			"wince" : "null.wav"
 		}
 	}
 }

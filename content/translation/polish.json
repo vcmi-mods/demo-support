@@ -1,5 +1,7 @@
 {
-	"map.h3demo.event.0.description" : "Witaj w wersji demonstracyjnej Heroes of Might and Magic III.\n\nZ kim chcesz walczyć najpierw... z martwymi czy pochowanymi?",
-	"map.h3demo.header.description" : "Z kim chcesz walczyć najpierw? Z martwymi czy pochowanymi?",
-	"map.h3demo.header.name" : "Martwi i pochowani"
+	"map.h3demo.event.0.description": "Witaj w wersji demonstracyjnej Heroes of Might and Magic III.\n\nZ kim chcesz walczyć najpierw... z martwymi czy pochowanymi?",
+	"map.h3demo.header.description": "Z kim chcesz walczyć najpierw? Z martwymi czy pochowanymi?",
+	"map.h3demo.header.name": "Martwi i pochowani",
+	"mod.name": "Heroes III Demo",
+	"mod.description": "Ten mod umożliwia grę w wersję demonstracyjną Heroes of Might and Magic III.<br/>Zawiera ograniczony wybór treści, ale nadal oferuje różnorodne elementy rozgrywki.<br/><br/>Dostępne miasta:<br/>- 🏰 Zamek (Castle)<br/>- 🏛️ Lochy (Dungeon)<br/>- ☠️ Nekropolia (Necropolis)<br/><br/>Możesz zagrać na oryginalnej mapie demo <b>Martwi i pochowani</b> lub wygenerować losową.<br/><br/>Dodatkowo możesz włączyć inne mody, aby dodać nowe miasta, obiekty i wiele więcej!"
 }

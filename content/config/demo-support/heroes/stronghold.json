@@ -1,14 +1,11 @@
 {
-	"core:shiva":
-	{
+	"core:shiva" : {
 		"special" : true
 	},
-	"core:krellion":
-	{
+	"core:krellion" : {
 		"special" : true
 	},
-	"core:vey":
-	{
+	"core:vey" : {
 		"special" : true
 	}
 }

@@ -1,41 +1,33 @@
 {
-	"core:grandElf" :
-	{
+	"core:grandElf" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:silverPegasus" :
-	{
+	"core:silverPegasus" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:dendroidGuard" :
-	{
+	"core:dendroidGuard" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:dendroidSoldier" :
-	{
+	"core:dendroidSoldier" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:unicorn" :
-	{
+	"core:unicorn" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:warUnicorn" :
-	{
+	"core:warUnicorn" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:greenDragon" :
-	{
+	"core:greenDragon" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:goldDragon" :
-	{
+	"core:goldDragon" : {
 		"disabled" : true,
 		"graphics" : null
 	}

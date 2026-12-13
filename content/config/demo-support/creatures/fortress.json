@@ -1,51 +1,41 @@
 {
-	"core:gorgon" :
-	{
+	"core:gorgon" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:mightyGorgon" :
-	{
+	"core:mightyGorgon" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:serpentFly" :
-	{
+	"core:serpentFly" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:fireDragonFly" :
-	{
+	"core:fireDragonFly" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:basilisk" :
-	{
+	"core:basilisk" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:greaterBasilisk" :
-	{
+	"core:greaterBasilisk" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:wyvern" :
-	{
+	"core:wyvern" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:wyvernMonarch" :
-	{
+	"core:wyvernMonarch" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:hydra" :
-	{
+	"core:hydra" : {
 		"disabled" : true,
 		"graphics" : null
 	},
-	"core:chaosHydra" :
-	{
+	"core:chaosHydra" : {
 		"disabled" : true,
 		"graphics" : null
 	}
