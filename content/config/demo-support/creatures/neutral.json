@@ -1,17 +1,17 @@
 {
 	"core:goldGolem" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null
 	},
 	"core:diamondGolem" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null
 	},
 	"core:azureDragon" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null,
 		"sound" :
 		{
@@ -25,7 +25,7 @@
 	},
 	"core:crystalDragon" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null,
 		"sound" :
 		{
@@ -39,7 +39,7 @@
 	},
 	"core:fairieDragon" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null,
 		"sound" :
 		{
@@ -53,7 +53,7 @@
 	},
 	"core:rustDragon" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null,
 		"sound" :
 		{
@@ -67,7 +67,7 @@
 	},
 	"core:enchanter" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null,
 		"sound" :
 		{
@@ -81,12 +81,12 @@
 	},
 	"core:sharpshooter" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null
 	},
 	"core:troll" :
 	{
-		"special" : true,
+		"disabled" : true,
 		"graphics" : null,
 		"sound" :
 		{

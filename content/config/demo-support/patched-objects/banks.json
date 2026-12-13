@@ -141,49 +141,49 @@
 						"message" : 34,
 						"appearChance" : { "min" : 0, "max" : 30 },
 						"guards" : [
-							{ "amount" : 6, "type" : "serpentFly" },
-							{ "amount" : 6, "type" : "serpentFly" },
-							{ "amount" : 6, "type" : "serpentFly" },
-							{ "amount" : 6, "type" : "serpentFly" },
-							{ "amount" : 6, "type" : "serpentFly" }
+							{ "amount" : 6, "type" : "harpyHag" },
+							{ "amount" : 6, "type" : "harpyHag" },
+							{ "amount" : 6, "type" : "harpyHag" },
+							{ "amount" : 6, "type" : "harpyHag" },
+							{ "amount" : 6, "type" : "harpyHag" }
 						],
-						"creatures" : [ { "amount" : 40, "type" : "serpentFly" } ]
+						"creatures" : [ { "amount" : 40, "type" : "harpyHag" } ]
 					},
 					{
 						"message" : 34,
 						"appearChance" : { "min" : 30, "max" : 60 },
 						"guards" : [
-							{ "amount" : 9, "type" : "serpentFly" },
-							{ "amount" : 9, "type" : "serpentFly" },
-							{ "amount" : 9, "type" : "serpentFly" },
-							{ "amount" : 9, "type" : "serpentFly" },
-							{ "amount" : 9, "type" : "serpentFly" }
+							{ "amount" : 9, "type" : "harpyHag" },
+							{ "amount" : 9, "type" : "harpyHag" },
+							{ "amount" : 9, "type" : "harpyHag" },
+							{ "amount" : 9, "type" : "harpyHag" },
+							{ "amount" : 9, "type" : "harpyHag" }
 						],
-						"creatures" : [ { "amount" : 60, "type" : "serpentFly" } ]
+						"creatures" : [ { "amount" : 60, "type" : "harpyHag" } ]
 					},
 					{
 						"message" : 34,
 						"appearChance" : { "min" : 60, "max" : 90 },
 						"guards" : [
-							{ "amount" : 12, "type" : "serpentFly" },
-							{ "amount" : 12, "type" : "serpentFly" },
-							{ "amount" : 12, "type" : "serpentFly" },
-							{ "amount" : 12, "type" : "serpentFly" },
-							{ "amount" : 12, "type" : "serpentFly" }
+							{ "amount" : 12, "type" : "harpyHag" },
+							{ "amount" : 12, "type" : "harpyHag" },
+							{ "amount" : 12, "type" : "harpyHag" },
+							{ "amount" : 12, "type" : "harpyHag" },
+							{ "amount" : 12, "type" : "harpyHag" }
 						],
-						"creatures" : [ { "amount" : 80, "type" : "serpentFly" } ]
+						"creatures" : [ { "amount" : 80, "type" : "harpyHag" } ]
 					},
 					{
 						"message" : 34,
 						"appearChance" : { "min" : 90, "max" : 100 },
 						"guards" : [
-							{ "amount" : 18, "type" : "serpentFly" },
-							{ "amount" : 18, "type" : "serpentFly" },
-							{ "amount" : 18, "type" : "serpentFly" },
-							{ "amount" : 18, "type" : "serpentFly" },
-							{ "amount" : 18, "type" : "serpentFly" }
+							{ "amount" : 18, "type" : "harpyHag" },
+							{ "amount" : 18, "type" : "harpyHag" },
+							{ "amount" : 18, "type" : "harpyHag" },
+							{ "amount" : 18, "type" : "harpyHag" },
+							{ "amount" : 18, "type" : "harpyHag" }
 						],
-						"creatures" : [ { "amount" : 120, "type" : "serpentFly" } ]
+						"creatures" : [ { "amount" : 120, "type" : "harpyHag" } ]
 					}
 				]
 			}
